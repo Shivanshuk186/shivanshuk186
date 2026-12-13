@@ -8,7 +8,7 @@ B.Tech AI&ML student exploring software engineering, AI systems, and scalable ap
 - Exploring observability, evals, RL fine-tuning, and multimodal agents
 
 ##  Tech Stack
-- Languages: Python, JavaScript, Java, C++, SQL
+- Languages: Python, JavaScript, C++, SQL
 - AI/ML: PyTorch, scikit-learn, RAG, Hugging Face
 - Backend: Node.js, Express.js
 - Frontend: React
